@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isda-simm-initial-margin-calculator"
+version = "0.1.0"
+description = "Zero-dependency ISDA SIMM OTC Derivatives Initial Margin Aggregator across IR, Equity & FX risk classes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+isda-simm-initial-margin-calculator = "isda_simm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
